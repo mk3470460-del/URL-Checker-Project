@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Checker | Cyber Safety Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">⌁</span> Cyber Safety Lab</a>
+    <span class="tag">BCA MINI PROJECT</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> SIMPLE URL FORMAT CHECKER</div>
+      <h1>URL Checker is <span>here.</span></h1>
+      <p class="intro">A small tool that helps you inspect a website address before you open it. Paste a URL and see what looks right, what needs attention, and what each domain ending means.</p>
+
+      <div class="checker card">
+        <label for="urlInput">Enter a website link</label>
+        <div class="input-row">
+          <input id="urlInput" type="text" spellcheck="false" placeholder="https://www.example.com">
+          <button id="checkBtn">Check URL <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="hint">Try: https://www.example.com</div>
+        <div class="quick-examples">
+          <button class="example" data-url="https://www.example.com">Use a good-format example</button>
+          <button class="example" data-url="http://www.example.com">Try HTTP</button>
+          <button class="example" data-url="https://ww.example.com">Try a typo</button>
+        </div>
+      </div>
+
+      <section id="result" class="result card" aria-live="polite" hidden>
+        <div class="result-head">
+          <div>
+            <div class="eyebrow">CHECK RESULT</div>
+            <h2 id="resultTitle">URL report</h2>
+          </div>
+          <span id="overallBadge" class="badge">Waiting</span>
+        </div>
+        <p id="summary" class="summary"></p>
+        <div id="checks" class="checks"></div>
+        <div class="domain-info">
+          <div class="domain-label">DOMAIN ENDING</div>
+          <div id="tldName" class="tld-name">—</div>
+          <p id="tldMeaning">The meaning of the domain ending will appear here.</p>
+        </div>
+        <p class="disclaimer">Learning note: this checker validates URL format only. It does not visit the website, scan its content, or prove that the site is safe. A correctly formatted HTTPS website can still be fraudulent.</p>
+      </section>
+    </section>
+
+    <section class="content-grid">
+      <article class="card explainer">
+        <div class="eyebrow">THE BASICS</div>
+        <h2>Read a URL from left to right</h2>
+        <div class="url-breakdown">
+          <span class="part secure">https://</span><span class="part www">www.</span><span class="part domain">example</span><span class="part dot">.</span><span class="part tld">com</span>
+        </div>
+        <ul class="legend">
+          <li><b>https://</b> Secure connection protocol (when correctly configured).</li>
+          <li><b>www.</b> A common subdomain; not every real website needs it.</li>
+          <li><b>example</b> The registered domain name in this example.</li>
+          <li><b>.com</b> The top-level domain (TLD).</li>
+        </ul>
+      </article>
+
+      <article class="card explainer">
+        <div class="eyebrow">DOMAIN ENDINGS</div>
+        <h2>What does the ending mean?</h2>
+        <div class="tld-list">
+          <div><b>.com</b><span>Originally intended for commercial websites; now widely used.</span></div>
+          <div><b>.org</b><span>Originally intended for organizations, often non-profits; not restricted to them.</span></div>
+          <div><b>.in</b><span>India’s country-code domain (it does not mean “internet”).</span></div>
+          <div><b>.gov</b><span>Used for government entities. Rules vary by country; check the exact domain.</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card safety-note">
+      <div class="shield">✓</div>
+      <div><h2>One smart habit</h2><p>Check the spelling of the domain itself. Scammers can use look-alike names, extra words, or misleading endings. When in doubt, open the official website by typing its known address yourself.</p></div>
+    </section>
+
+    <footer>Made for learning • Cyber Security / BCA Project • URL Checker</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
